@@ -307,7 +307,7 @@
             Today's Eggs &amp; Chicken Rates
           </h2>
           <p class="mt-2 text-stone-600 text-sm sm:text-base">
-            Daily reference rates modeled on the Sakshi ePaper Greater Hyderabad Zone rate card, updated directly for <strong class="text-charcoal">KS Meat Mart</strong> customers.
+            Daily reference rates modeled on the ePaper Greater Hyderabad Zone rate card, updated directly for <strong class="text-charcoal">KS Meat Mart</strong> customers.
           </p>
         </div>
 
@@ -644,22 +644,9 @@
               </button>
             </div>
 
-            <!-- Secondary Subtle Actions: Sakshi ePaper Link + Owner Update Rates -->
+            <!-- Secondary Subtle Actions:  Link + Owner Update Rates -->
             <div class="flex items-center justify-center gap-2 w-full sm:w-auto">
-              <a
-                href="https://epaper.sakshi.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl border border-stone-300 bg-white hover:bg-stone-50 text-stone-700 font-semibold text-xs sm:text-sm transition-colors"
-                title="Verify morning Greater Hyderabad paper rates on Sakshi ePaper"
-              >
-                <svg class="w-4 h-4 text-brandred shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/>
-                  <line x1="10" y1="14" x2="21" y2="3"/>
-                </svg>
-                Sakshi ePaper
-              </a>
+            
 
               <button
                 id="openOwnerModalBtn"
@@ -675,9 +662,6 @@
             </div>
           </div>
 
-          <p id="rateSourceMeta" class="mt-3 text-center text-xs text-stone-500">
-            Source reference: Sakshi ePaper &bull; Greater Hyderabad Zone &bull; Rates subject to daily market changes.
-          </p>
         </div>
 
       </div>
@@ -1520,9 +1504,6 @@
         <div id="ownerPinStep" class="space-y-4">
           <div class="p-4 rounded-2xl bg-warmbg border border-stone-200 text-sm text-stone-600">
             Enter your 4-digit Owner PIN to update today's rates or connect a live Google Sheet CSV for automatic daily updates.
-            <div class="mt-1.5 text-xs font-semibold text-stone-500">
-              : <span class="font-mono text-charcoal bg-white px-1.5 py-0.5 rounded border border-stone-200">0000</span>
-            </div>
           </div>
 
           <form id="ownerPinForm" class="space-y-3">
@@ -1532,7 +1513,7 @@
               id="ownerPinInput"
               inputmode="numeric"
               maxlength="8"
-              placeholder="Enter PIN (e.g. 0000)"
+              placeholder="Enter PIN"
               class="w-full rounded-xl border border-stone-300 px-4 py-3 text-base font-bold tracking-widest text-charcoal focus:border-brandred focus:outline-none focus:ring-2 focus:ring-brandred/20"
             />
             <button type="submit" class="w-full py-3.5 rounded-xl bg-brandred hover:bg-brandred-dark text-white font-bold text-sm shadow-sm transition-colors">
@@ -1661,7 +1642,7 @@
         dressed: 223,
         skinless: 252,
         customDate: '',
-        sourceNote: 'Sakshi ePaper • Greater Hyderabad Zone',
+        sourceNote: '• Greater Hyderabad Zone',
       };
 
       const SHOP_CONFIG = {
@@ -1900,7 +1881,7 @@
             retailLive: sanitizeRateNumber(getByHeader(['retail'], 3), currentRates.retailLive),
             dressed: sanitizeRateNumber(getByHeader(['dress', 'withskin'], 4), currentRates.dressed),
             skinless: sanitizeRateNumber(getByHeader(['skinless'], 5), currentRates.skinless),
-            sourceNote: 'Live Google Sheet Sync • Sakshi ePaper Greater Hyderabad Zone',
+            sourceNote: 'Live Google Sheet Sync •  Greater Hyderabad Zone',
           };
         }
 
@@ -1916,7 +1897,7 @@
           retailLive: sanitizeRateNumber(dataCells[offset + 2], currentRates.retailLive),
           dressed: sanitizeRateNumber(dataCells[offset + 3], currentRates.dressed),
           skinless: sanitizeRateNumber(dataCells[offset + 4], currentRates.skinless),
-          sourceNote: 'Live Google Sheet Sync • Sakshi ePaper Greater Hyderabad Zone',
+          sourceNote: 'Live Google Sheet Sync •  Greater Hyderabad Zone',
         };
       }
 
@@ -2507,7 +2488,7 @@
             dressed: sanitizeRateNumber(editInputs.dressed.value, 0),
             skinless: sanitizeRateNumber(editInputs.skinless.value, 0),
             customDate: editInputs.rateDate ? editInputs.rateDate.value.trim() : '',
-            sourceNote: 'Updated by KS Meat Mart • Sakshi ePaper Greater Hyderabad Zone',
+            sourceNote: 'Updated by KS Meat Mart •  Greater Hyderabad Zone',
           };
 
           if (!updated.eggs12 || !updated.farmLive || !updated.retailLive || !updated.dressed || !updated.skinless) {
