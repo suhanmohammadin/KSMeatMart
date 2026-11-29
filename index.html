@@ -419,13 +419,13 @@
                     </div>
                   </div>
 
-                  <!-- MIDDLE COLUMN: Farm Gate Live Bird + Retail Live Bird -->
+                  <!-- MIDDLE COLUMN: Farm Rate Live Bird + Retail Live Bird -->
                   <div class="md:col-span-4 flex flex-col justify-between gap-3.5">
-                    <!-- Top Box: Farm Gate Live Bird -->
+                    <!-- Top Box: Farm Rate Live Bird -->
                     <div class="flex-1 flex items-stretch rounded-xl border-2 border-neccyellow-top bg-white overflow-hidden shadow-sm">
                       <div class="flex-1 px-3.5 py-3 flex flex-col justify-center">
                         <div class="font-display font-extrabold text-charcoal text-base sm:text-lg leading-tight">
-                          Farm Gate
+                          Farm Rate
                         </div>
                         <div class="font-display font-bold text-stone-700 text-sm sm:text-base leading-tight mt-0.5">
                           Live Bird
@@ -823,7 +823,7 @@
                 </div>
               </div>
               <div class="text-center border-l border-stone-200">
-                <div class="text-[11px] font-semibold text-stone-500">Farm Gate</div>
+                <div class="text-[11px] font-semibold text-stone-500">Farm Rate</div>
                 <div class="font-display font-extrabold text-charcoal text-base">
                   &#8377;<span class="js-live-farm">117</span><span class="text-xs font-semibold text-stone-600">/kg</span>
                 </div>
@@ -962,11 +962,11 @@
 
             <h3 class="font-display font-bold text-xl text-charcoal">Bulk &amp; Party Orders</h3>
             <p class="mt-1.5 text-sm text-stone-600 leading-relaxed">
-              Special farm-gate wholesale pricing and punctual early-morning supply for weddings, events, hotels &amp; caterers.
+              Special farm-Rate wholesale pricing and punctual early-morning supply for weddings, events, hotels &amp; caterers.
             </p>
 
             <div class="mt-4 p-2.5 rounded-xl bg-warmbg border border-stone-200 text-center">
-              <div class="text-[11px] font-semibold text-stone-500">Farm Gate Reference</div>
+              <div class="text-[11px] font-semibold text-stone-500">Farm Rate Reference</div>
               <div class="font-display font-extrabold text-charcoal text-sm mt-0.5">
                 Live Bird &#8377;<span class="js-live-farm">117</span>/kg &bull; Special Bulk Deals
               </div>
@@ -1521,7 +1521,7 @@
           <div class="p-4 rounded-2xl bg-warmbg border border-stone-200 text-sm text-stone-600">
             Enter your 4-digit Owner PIN to update today's rates or connect a live Google Sheet CSV for automatic daily updates.
             <div class="mt-1.5 text-xs font-semibold text-stone-500">
-              First-time setup default PIN: <span class="font-mono text-charcoal bg-white px-1.5 py-0.5 rounded border border-stone-200">0000</span>
+              : <span class="font-mono text-charcoal bg-white px-1.5 py-0.5 rounded border border-stone-200">0000</span>
             </div>
           </div>
 
@@ -1563,7 +1563,7 @@
                 <input type="number" id="editEggs12" min="1" step="1" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
               </div>
               <div class="col-span-2 sm:col-span-1">
-                <label for="editFarmLive" class="block text-xs font-bold text-stone-600 mb-1">Farm Gate Live Bird (&#8377;/Kg)</label>
+                <label for="editFarmLive" class="block text-xs font-bold text-stone-600 mb-1">Farm Rate Live Bird (&#8377;/Kg)</label>
                 <input type="number" id="editFarmLive" min="1" step="1" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
               </div>
               <div>
@@ -2203,7 +2203,7 @@
           const boxH = 133;
           const rowGap = 22;
 
-          drawChickenBox(366, bodyTop, boxW, boxH, 'Farm Gate', 'Live Bird', currentRates.farmLive);
+          drawChickenBox(366, bodyTop, boxW, boxH, 'Farm Rate', 'Live Bird', currentRates.farmLive);
           drawChickenBox(366, bodyTop + boxH + rowGap, boxW, boxH, 'Retail', 'Live Bird', currentRates.retailLive);
           drawChickenBox(764, bodyTop, boxW, boxH, 'Dressed', 'With Skin', currentRates.dressed);
           drawChickenBox(764, bodyTop + boxH + rowGap, boxW, boxH, 'Skinless', 'Chicken', currentRates.skinless);
@@ -2445,18 +2445,18 @@
             populateOwnerInputs();
             showModalMsg('Unlocked! Edit today\'s rates below and save.', 'success');
           } else {
-            showModalMsg('Incorrect PIN. Default setup PIN is 3799.', 'error');
+            showModalMsg('Incorrect PIN.', 'error');
             ownerPinInput.focus();
           }
         });
       }
 
-      // 1-Click Auto-Estimate Helper from Farm Gate Rate
+      // 1-Click Auto-Estimate Helper from Farm Rate Rate
       if (autoEstimateBtn) {
         autoEstimateBtn.addEventListener('click', function () {
           const farm = sanitizeRateNumber(editInputs.farmLive.value, 0);
           if (!farm) {
-            showModalMsg('Enter a valid Farm Gate Live Bird rate first.', 'error');
+            showModalMsg('Enter a valid Farm Rate Live Bird rate first.', 'error');
             editInputs.farmLive.focus();
             return;
           }
@@ -2467,7 +2467,7 @@
           editInputs.retailLive.value = estRetailLive;
           editInputs.dressed.value = estDressed;
           editInputs.skinless.value = estSkinless;
-          showModalMsg('Estimated Hyderabad retail rates from Farm Gate! Adjust if needed and click Save.', 'success');
+          showModalMsg('Estimated Hyderabad retail rates from Farm Rate! Adjust if needed and click Save.', 'success');
         });
       }
 
