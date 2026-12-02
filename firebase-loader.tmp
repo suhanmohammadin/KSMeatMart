@@ -1,0 +1,4 @@
+<!-- Firebase Web SDK initialization: load as an ES module -->
+<script type="module" src="/firebase-init.js"></script>
+</body>
+</html>
