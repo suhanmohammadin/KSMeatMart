@@ -2814,6 +2814,30 @@
       loadInitialRates();
       updateOrderUI();
     })();
+    
   </script>
+  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyBU1KkywF4GH-sr7HMun4rR5sGq5gqaS78",
+    authDomain: "ksmeatmart-ed5ab.firebaseapp.com",
+    projectId: "ksmeatmart-ed5ab",
+    storageBucket: "ksmeatmart-ed5ab.firebasestorage.app",
+    messagingSenderId: "312155128268",
+    appId: "1:312155128268:web:0fcc0b72b6e272318d5d69",
+    measurementId: "G-LM339DZVRJ"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
 </body>
 </html>
