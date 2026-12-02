@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KS Meat Mart (by AK Farms)</title>
-  <link rel="icon" type="image/png" href="/favicon.png?v=2">
-  <link rel="apple-touch-icon" href="/favicon.png?v=2">
+  <link rel="icon" type="image/png" href="favicon.png?v=3" />
+  <link rel="apple-touch-icon" href="favicon.png?v=3" />
   <meta name="description" content="KS Meat Mart by AK Farms in OU Colony, Shaikpet, Hyderabad. Check today's Greater Hyderabad Zone Chicken & Egg Rates, order fresh hygienic chicken, mutton & eggs with Free Home Delivery and 4 Eggs FREE on 1 Kg Chicken." />
 
   <!-- Google Fonts: Poppins & Inter with clean system fallbacks -->
@@ -313,9 +313,7 @@
           </p>
         </div>
 
-        <!-- =============================================================== -->
-        <!-- CLASSIC YELLOW & RED NEWSPAPER / NECC RATE BOARD CARD           -->
-        <!-- =============================================================== -->
+        <!-- CLASSIC YELLOW & RED NEWSPAPER / NECC RATE BOARD CARD -->
         <div class="max-w-[920px] mx-auto">
           <div id="rateBoardCard" class="rounded-2xl border-[4px] border-brandred bg-white shadow-2xl shadow-stone-900/10 overflow-hidden">
 
@@ -401,7 +399,7 @@
                 <!-- 3 Main Data Columns -->
                 <div class="flex-1 grid grid-cols-1 md:grid-cols-12 gap-3.5 items-stretch">
 
-                  <!-- LEFT HIGHLIGHT BOX: 12 Eggs Retail Rate (Vibrant Solid Yellow) -->
+                  <!-- LEFT HIGHLIGHT BOX: 12 Eggs Retail Rate -->
                   <div class="md:col-span-4 rounded-xl bg-gradient-to-b from-neccyellow-top to-neccyellow-bottom border-2 border-neccyellow-gold/70 p-4 sm:p-5 flex flex-col items-center justify-center text-center shadow-inner">
                     <div class="font-display font-extrabold text-charcoal text-2xl sm:text-[26px] leading-tight">
                       12 Eggs
@@ -419,7 +417,6 @@
 
                   <!-- MIDDLE COLUMN: Farm Rate Live Bird + Retail Live Bird -->
                   <div class="md:col-span-4 flex flex-col justify-between gap-3.5">
-                    <!-- Top Box: Farm Rate Live Bird -->
                     <div class="flex-1 flex items-stretch rounded-xl border-2 border-neccyellow-top bg-white overflow-hidden shadow-sm">
                       <div class="flex-1 px-3.5 py-3 flex flex-col justify-center">
                         <div class="font-display font-extrabold text-charcoal text-base sm:text-lg leading-tight">
@@ -439,7 +436,6 @@
                       </div>
                     </div>
 
-                    <!-- Bottom Box: Retail Live Bird -->
                     <div class="flex-1 flex items-stretch rounded-xl border-2 border-neccyellow-top bg-white overflow-hidden shadow-sm">
                       <div class="flex-1 px-3.5 py-3 flex flex-col justify-center">
                         <div class="font-display font-extrabold text-charcoal text-base sm:text-lg leading-tight">
@@ -462,7 +458,6 @@
 
                   <!-- RIGHT COLUMN: Dressed With Skin + Skinless Chicken -->
                   <div class="md:col-span-4 flex flex-col justify-between gap-3.5">
-                    <!-- Top Box: Dressed With Skin -->
                     <div class="flex-1 flex items-stretch rounded-xl border-2 border-neccyellow-top bg-white overflow-hidden shadow-sm">
                       <div class="flex-1 px-3.5 py-3 flex flex-col justify-center">
                         <div class="font-display font-extrabold text-charcoal text-base sm:text-lg leading-tight">
@@ -482,7 +477,6 @@
                       </div>
                     </div>
 
-                    <!-- Bottom Box: Skinless Chicken -->
                     <div class="flex-1 flex items-stretch rounded-xl border-2 border-neccyellow-top bg-white overflow-hidden shadow-sm">
                       <div class="flex-1 px-3.5 py-3 flex flex-col justify-center">
                         <div class="font-display font-extrabold text-charcoal text-base sm:text-lg leading-tight">
@@ -512,9 +506,9 @@
                   </span>
                 </div>
 
-                <!-- Mobile Subtle Note for Conditions Apply -->
+                <!-- Mobile Subtle Note -->
                 <div class="md:hidden text-right text-[11px] font-medium text-stone-500 -mt-1">
-                  - Conditions Apply.
+                  Conditions Apply.
                 </div>
 
               </div>
@@ -611,11 +605,8 @@
           <!-- Inline Toast Notification Banner for Rate Board Actions -->
           <div id="rateActionToast" class="hidden mt-3 rounded-xl px-4 py-3 text-sm font-semibold border text-center" role="status"></div>
 
-          <!-- ============================================================= -->
-          <!-- UTILITY ACTION BAR DIRECTLY BELOW RATE BOARD                  -->
-          <!-- ============================================================= -->
+          <!-- UTILITY ACTION BAR DIRECTLY BELOW RATE BOARD -->
           <div class="mt-4 flex flex-wrap items-center justify-center sm:justify-between gap-2.5">
-            <!-- Primary Actions: Order at Today's Rate + Download PNG -->
             <div class="flex flex-wrap items-center justify-center gap-2.5 w-full sm:w-auto">
               <button
                 id="orderAtTodayRateBtn"
@@ -642,7 +633,6 @@
               </button>
             </div>
 
-            <!-- Secondary Subtle Actions: Owner Update Rates -->
             <div class="flex items-center justify-center gap-2 w-full sm:w-auto">
               <button
                 id="openOwnerModalBtn"
@@ -718,6 +708,7 @@
 
             <div class="mt-auto pt-5">
               <a
+                id="waLinkSkinless"
                 href="https://wa.me/919281113799?text=Hello%20KS%20Meat%20Mart%2C%20I%20would%20like%20to%20order%20Skinless%20Chicken%20(with%20the%204%20Free%20Eggs%20offer)."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -763,6 +754,7 @@
 
             <div class="mt-auto pt-5">
               <a
+                id="waLinkDressed"
                 href="https://wa.me/919281113799?text=Hello%20KS%20Meat%20Mart%2C%20I%20would%20like%20to%20order%20Dressed%20Chicken%20(With%20Skin)%20with%204%20Free%20Eggs."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -818,6 +810,7 @@
 
             <div class="mt-auto pt-5">
               <a
+                id="waLinkLiveBird"
                 href="https://wa.me/919281113799?text=Hello%20KS%20Meat%20Mart%2C%20I%20would%20like%20to%20order%20Live%20Bird%20at%20today%27s%20rate."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -914,6 +907,7 @@
 
             <div class="mt-auto pt-5">
               <a
+                id="waLinkEggs"
                 href="https://wa.me/919281113799?text=Hello%20KS%20Meat%20Mart%2C%20I%20would%20like%20to%20order%20Farm%20Fresh%20Eggs."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -1216,7 +1210,6 @@
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <!-- Trust Card 1 -->
           <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
             <div class="w-12 h-12 rounded-xl bg-brandred text-white flex items-center justify-center mb-4">
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
@@ -1227,7 +1220,6 @@
             </p>
           </div>
 
-          <!-- Trust Card 2 -->
           <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
             <div class="w-12 h-12 rounded-xl bg-brandred text-white flex items-center justify-center mb-4">
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg>
@@ -1238,7 +1230,6 @@
             </p>
           </div>
 
-          <!-- Trust Card 3 -->
           <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
             <div class="w-12 h-12 rounded-xl bg-brandred text-white flex items-center justify-center mb-4">
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
@@ -1249,7 +1240,6 @@
             </p>
           </div>
 
-          <!-- Trust Card 4 -->
           <div class="bg-white rounded-2xl p-6 border border-stone-200 shadow-sm">
             <div class="w-12 h-12 rounded-xl bg-brandred text-white flex items-center justify-center mb-4">
               <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
@@ -1472,7 +1462,7 @@
   </a>
 
   <!-- ===================================================================== -->
-  <!-- 12. OWNER RATE UPDATE MODAL (SYNCED TO FIREBASE CLOUD FIRESTORE)      -->
+  <!-- 12. OWNER RATE UPDATE MODAL (FIREBASE CLOUD FIRESTORE LIVE SYNC)      -->
   <!-- ===================================================================== -->
   <div id="ownerModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-charcoal/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="ownerModalTitle">
     <div class="w-full max-w-lg max-h-[92vh] overflow-y-auto rounded-3xl bg-white border border-stone-200 shadow-2xl">
@@ -1518,15 +1508,15 @@
         </div>
 
         <!-- STEP 2: RATE EDITOR VIEW (Hidden until unlocked) -->
-        <div id="ownerEditorStep" class="hidden space-y-5">
+        <form id="ownerEditorStep" class="hidden space-y-5">
 
           <!-- Firebase Connection Badge -->
           <div id="firebaseSyncBadge" class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-semibold">
             <span>Cloud Sync: Firebase Firestore (ksmm-90088)</span>
-            <span id="firebaseBadgeState" class="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold">Ready</span>
+            <span id="firebaseBadgeState" class="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] font-bold">Connecting...</span>
           </div>
 
-          <!-- Manual Daily Rates Form -->
+          <!-- Manual Daily Rates Fields -->
           <div class="space-y-3.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <h4 class="font-display font-bold text-sm text-charcoal uppercase tracking-wider">Today's 5 Paper Rates (₹)</h4>
@@ -1542,23 +1532,23 @@
             <div class="grid grid-cols-2 gap-3">
               <div class="col-span-2 sm:col-span-1">
                 <label for="editEggs12" class="block text-xs font-bold text-stone-600 mb-1">12 Eggs Retail Rate (₹)</label>
-                <input type="number" id="editEggs12" min="1" step="1" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
+                <input type="number" id="editEggs12" min="1" step="1" required class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
               </div>
               <div class="col-span-2 sm:col-span-1">
                 <label for="editFarmLive" class="block text-xs font-bold text-stone-600 mb-1">Farm Rate Live Bird (₹/Kg)</label>
-                <input type="number" id="editFarmLive" min="1" step="1" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
+                <input type="number" id="editFarmLive" min="1" step="1" required class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
               </div>
               <div>
                 <label for="editRetailLive" class="block text-xs font-bold text-stone-600 mb-1">Retail Live Bird (₹/Kg)</label>
-                <input type="number" id="editRetailLive" min="1" step="1" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
+                <input type="number" id="editRetailLive" min="1" step="1" required class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
               </div>
               <div>
                 <label for="editDressed" class="block text-xs font-bold text-stone-600 mb-1">Dressed With Skin (₹/Kg)</label>
-                <input type="number" id="editDressed" min="1" step="1" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
+                <input type="number" id="editDressed" min="1" step="1" required class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
               </div>
               <div>
                 <label for="editSkinless" class="block text-xs font-bold text-stone-600 mb-1">Skinless Chicken (₹/Kg)</label>
-                <input type="number" id="editSkinless" min="1" step="1" class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
+                <input type="number" id="editSkinless" min="1" step="1" required class="w-full rounded-xl border border-stone-300 px-3.5 py-2.5 text-sm font-bold text-charcoal focus:border-brandred focus:outline-none" />
               </div>
               <div>
                 <label for="editRateDate" class="block text-xs font-bold text-stone-600 mb-1">Rate Date <span class="font-normal text-stone-400">(Blank = Today)</span></label>
@@ -1570,7 +1560,7 @@
           <!-- Modal Action Buttons -->
           <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
             <button
-              type="button"
+              type="submit"
               id="saveOwnerRatesBtn"
               class="flex-1 py-3.5 rounded-xl bg-whatsapp hover:bg-whatsapp-dark text-white font-bold text-sm shadow-sm transition-colors"
             >
@@ -1584,7 +1574,7 @@
               Reset Defaults
             </button>
           </div>
-        </div>
+        </form>
 
       </div>
     </div>
@@ -1595,7 +1585,7 @@
   <!-- ===================================================================== -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
-    import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
+    import { getAnalytics, isSupported as isAnalyticsSupported } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
     import {
       getFirestore,
       doc,
@@ -1617,16 +1607,15 @@
     };
 
     const app = initializeApp(firebaseConfig);
-    try {
-      getAnalytics(app);
-    } catch (e) {
-      // Analytics is optional; ignore if blocked by browser or ad-blocker
-    }
+    isAnalyticsSupported()
+      .then((supported) => { if (supported) getAnalytics(app); })
+      .catch(() => {});
+
     const db = getFirestore(app);
     const ratesDocRef = doc(db, "ksMeatMart", "dailyRates");
 
     // =====================================================================
-    // 2. SHOP & DEFAULT RATE CONFIGURATION
+    // 2. SHOP CONFIG & APP STATE
     // =====================================================================
     const DEFAULT_RATES = {
       eggs12: 76,
@@ -1653,9 +1642,84 @@
     let currentRates = { ...DEFAULT_RATES };
     let isFirebaseLive = false;
     let lastSyncTimeText = '';
+    let isOwnerUnlocked = false;
+    let selectedQuantity = '1 kg';
+    let toastTimer = null;
 
     // =====================================================================
-    // 3. HELPER: IST DATE & TIME FORMATTING
+    // 3. DOM ELEMENT REFERENCES (INITIALIZED UP FRONT)
+    // =====================================================================
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    const rateEls = {
+      eggs12: document.getElementById('rate-eggs-12'),
+      eggsTrayMini: document.getElementById('rate-eggs-tray-mini'),
+      farmLive: document.getElementById('rate-farm-live'),
+      retailLive: document.getElementById('rate-retail-live'),
+      dressed: document.getElementById('rate-dressed'),
+      skinless: document.getElementById('rate-skinless'),
+      liveDate: document.getElementById('liveRateDate'),
+      syncDot: document.getElementById('syncStatusDot'),
+      syncText: document.getElementById('syncStatusText'),
+      toast: document.getElementById('rateActionToast'),
+      badgeState: document.getElementById('firebaseBadgeState'),
+    };
+
+    const waProductLinks = {
+      skinless: document.getElementById('waLinkSkinless'),
+      dressed: document.getElementById('waLinkDressed'),
+      liveBird: document.getElementById('waLinkLiveBird'),
+      eggs: document.getElementById('waLinkEggs'),
+    };
+
+    const orderAtTodayRateBtn = document.getElementById('orderAtTodayRateBtn');
+    const downloadRateCardBtn = document.getElementById('downloadRateCardBtn');
+
+    const ownerModal = document.getElementById('ownerModal');
+    const openOwnerModalBtn = document.getElementById('openOwnerModalBtn');
+    const closeOwnerModalBtn = document.getElementById('closeOwnerModalBtn');
+    const ownerModalMsg = document.getElementById('ownerModalMsg');
+    const ownerPinStep = document.getElementById('ownerPinStep');
+    const ownerPinForm = document.getElementById('ownerPinForm');
+    const ownerPinInput = document.getElementById('ownerPinInput');
+    const ownerEditorStep = document.getElementById('ownerEditorStep');
+
+    const editInputs = {
+      eggs12: document.getElementById('editEggs12'),
+      farmLive: document.getElementById('editFarmLive'),
+      retailLive: document.getElementById('editRetailLive'),
+      dressed: document.getElementById('editDressed'),
+      skinless: document.getElementById('editSkinless'),
+      rateDate: document.getElementById('editRateDate'),
+    };
+
+    const autoEstimateBtn = document.getElementById('autoEstimateBtn');
+    const saveOwnerRatesBtn = document.getElementById('saveOwnerRatesBtn');
+    const resetDefaultRatesBtn = document.getElementById('resetDefaultRatesBtn');
+
+    const orderForm = document.getElementById('whatsappOrderForm');
+    const itemSelect = document.getElementById('orderItem');
+    const cutSelect = document.getElementById('orderCut');
+    const qtyButtons = document.querySelectorAll('.qty-btn');
+    const customQtyWrapper = document.getElementById('customQtyWrapper');
+    const customQtyInput = document.getElementById('customQtyInput');
+    const freeEggsNotice = document.getElementById('freeEggsNotice');
+    const fulfillmentRadios = document.querySelectorAll('input[name="fulfillment"]');
+    const customerNameInput = document.getElementById('customerName');
+    const deliveryAddressInput = document.getElementById('deliveryAddress');
+    const addressReqStar = document.getElementById('addressReqStar');
+    const orderNotesInput = document.getElementById('orderNotes');
+    const estimatedTotalBreakdown = document.getElementById('estimatedTotalBreakdown');
+    const estimatedTotalAmount = document.getElementById('estimatedTotalAmount');
+    const orderPreviewText = document.getElementById('orderPreviewText');
+    const formStatusBox = document.getElementById('formStatusBox');
+    const copyOrderBtn = document.getElementById('copyOrderBtn');
+
+    // =====================================================================
+    // 4. HELPER UTILITIES
     // =====================================================================
     function getISTDateFormatted() {
       try {
@@ -1711,14 +1775,29 @@
       return Number.isFinite(num) && num > 0 ? num : fallback;
     }
 
-    // =====================================================================
-    // 4. MOBILE NAVIGATION MENU
-    // =====================================================================
-    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-    const mobileMenu = document.getElementById('mobileMenu');
-    const menuIconOpen = document.getElementById('menuIconOpen');
-    const menuIconClose = document.getElementById('menuIconClose');
+    function buildWhatsAppUrl(message) {
+      return `https://wa.me/${SHOP_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
 
+    function showRateToast(message, type) {
+      if (!rateEls.toast) return;
+      rateEls.toast.textContent = message;
+      rateEls.toast.className = 'mt-3 rounded-xl px-4 py-3 text-sm font-semibold border text-center';
+      if (type === 'error') {
+        rateEls.toast.classList.add('bg-red-50', 'border-red-200', 'text-red-800');
+      } else {
+        rateEls.toast.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-800');
+      }
+      rateEls.toast.classList.remove('hidden');
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => {
+        rateEls.toast.classList.add('hidden');
+      }, 4500);
+    }
+
+    // =====================================================================
+    // 5. MOBILE NAVIGATION MENU
+    // =====================================================================
     function setMobileMenu(isOpen) {
       if (!mobileMenu || !mobileMenuBtn) return;
       mobileMenu.classList.toggle('hidden', !isOpen);
@@ -1738,39 +1817,183 @@
     });
 
     // =====================================================================
-    // 5. RATE BOARD RENDERING & REAL-TIME FIREBASE SYNC
+    // 6. ORDER BUILDER FUNCTIONS
     // =====================================================================
-    const rateEls = {
-      eggs12: document.getElementById('rate-eggs-12'),
-      eggsTrayMini: document.getElementById('rate-eggs-tray-mini'),
-      farmLive: document.getElementById('rate-farm-live'),
-      retailLive: document.getElementById('rate-retail-live'),
-      dressed: document.getElementById('rate-dressed'),
-      skinless: document.getElementById('rate-skinless'),
-      liveDate: document.getElementById('liveRateDate'),
-      syncDot: document.getElementById('syncStatusDot'),
-      syncText: document.getElementById('syncStatusText'),
-      toast: document.getElementById('rateActionToast'),
-      badgeState: document.getElementById('firebaseBadgeState'),
-    };
-
-    let toastTimer = null;
-    function showRateToast(message, type) {
-      if (!rateEls.toast) return;
-      rateEls.toast.textContent = message;
-      rateEls.toast.className = 'mt-3 rounded-xl px-4 py-3 text-sm font-semibold border text-center';
+    function showFormStatus(msg, type) {
+      if (!formStatusBox) return;
+      formStatusBox.textContent = msg;
+      formStatusBox.className = 'rounded-xl p-4 text-sm font-semibold border';
       if (type === 'error') {
-        rateEls.toast.classList.add('bg-red-50', 'border-red-200', 'text-red-800');
+        formStatusBox.classList.add('bg-red-50', 'border-red-200', 'text-red-800');
       } else {
-        rateEls.toast.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-800');
+        formStatusBox.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-800');
       }
-      rateEls.toast.classList.remove('hidden');
-      window.clearTimeout(toastTimer);
-      toastTimer = window.setTimeout(() => {
-        rateEls.toast.classList.add('hidden');
-      }, 4500);
+      formStatusBox.classList.remove('hidden');
     }
 
+    function hideFormStatus() {
+      if (formStatusBox) formStatusBox.classList.add('hidden');
+    }
+
+    function getFulfillment() {
+      const checked = document.querySelector('input[name="fulfillment"]:checked');
+      return checked ? checked.value : 'Free Home Delivery';
+    }
+
+    function getEffectiveQuantity() {
+      if (selectedQuantity === 'Custom') {
+        const val = customQtyInput.value.trim();
+        return val || 'Custom (please confirm)';
+      }
+      return selectedQuantity;
+    }
+
+    function qualifiesForFreeEggs() {
+      const item = itemSelect.value.toLowerCase();
+      if (!item.includes('chicken')) return false;
+      if (selectedQuantity === '1 kg' || selectedQuantity === '2 kg' || selectedQuantity === '5 kg+') {
+        return true;
+      }
+      if (selectedQuantity === 'Custom') {
+        const match = customQtyInput.value.match(/(\d+(\.\d+)?)/);
+        if (match && parseFloat(match[1]) >= 1 && !/g(ram)?s?\b/i.test(customQtyInput.value)) {
+          return true;
+        }
+      }
+      return false;
+    }
+
+    function getTodayRateReferenceLine() {
+      const item = itemSelect.value;
+      if (item === 'Chicken - Skinless') return `₹${currentRates.skinless}/kg (Today's Board Rate)`;
+      if (item === 'Chicken - With Skin') return `₹${currentRates.dressed}/kg (Today's Board Rate)`;
+      if (item === 'Chicken - Live Bird') return `₹${currentRates.retailLive}/kg (Today's Board Rate)`;
+      if (item === 'Farm Eggs (12 Eggs Pack)') return `₹${currentRates.eggs12} per 12 Eggs`;
+      if (item === 'Farm Eggs (30 Eggs Tray)') return `₹${Math.round((currentRates.eggs12 / 12) * 30)} per 30 Eggs Tray`;
+      return '';
+    }
+
+    function getEstimatedTotalInfo() {
+      const item = itemSelect.value;
+      const qtyRaw = getEffectiveQuantity();
+      let unitPrice = 0;
+      let unitLabel = 'kg';
+
+      if (item === 'Chicken - Skinless') unitPrice = currentRates.skinless;
+      else if (item === 'Chicken - With Skin') unitPrice = currentRates.dressed;
+      else if (item === 'Chicken - Live Bird') unitPrice = currentRates.retailLive;
+      else if (item === 'Farm Eggs (12 Eggs Pack)') { unitPrice = currentRates.eggs12; unitLabel = 'pack'; }
+      else if (item === 'Farm Eggs (30 Eggs Tray)') { unitPrice = Math.round((currentRates.eggs12 / 12) * 30); unitLabel = 'tray'; }
+
+      if (!unitPrice) {
+        return { amount: null, breakdown: 'Daily market rate confirmed on WhatsApp' };
+      }
+
+      let multiplier = null;
+      if (unitLabel === 'kg') {
+        if (qtyRaw === '500g') multiplier = 0.5;
+        else if (qtyRaw === '1 kg') multiplier = 1;
+        else if (qtyRaw === '2 kg') multiplier = 2;
+        else if (qtyRaw === '5 kg+') multiplier = 5;
+        else {
+          const m = String(qtyRaw).match(/(\d+(\.\d+)?)/);
+          if (m) {
+            const val = parseFloat(m[1]);
+            multiplier = /g(ram)?s?\b/i.test(qtyRaw) ? val / 1000 : val;
+          }
+        }
+      } else {
+        const m = String(qtyRaw).match(/(\d+(\.\d+)?)/);
+        multiplier = m ? parseFloat(m[1]) : 1;
+      }
+
+      if (!multiplier || multiplier <= 0) {
+        return { amount: null, breakdown: `Today's rate: ₹${unitPrice}/${unitLabel}` };
+      }
+
+      const total = Math.round(unitPrice * multiplier);
+      const prefix = qtyRaw === '5 kg+' ? `₹${total}+` : `₹${total}`;
+      return {
+        amount: prefix,
+        breakdown: `${qtyRaw} × ₹${unitPrice}/${unitLabel}${qualifiesForFreeEggs() ? ' (+ 4 Eggs FREE)' : ''}`,
+      };
+    }
+
+    function buildOrderMessage() {
+      const item = itemSelect.value;
+      const isEggs = item.includes('Eggs');
+      const isKheema = item.includes('Kheema');
+      const cut = isEggs ? 'Standard Pack' : (isKheema ? 'Fresh Minced Kheema' : cutSelect.value);
+      const qty = getEffectiveQuantity();
+      const fulfillment = getFulfillment();
+      const name = customerNameInput.value.trim() || '[Your Name]';
+      const address = deliveryAddressInput.value.trim();
+      const notes = orderNotesInput.value.trim();
+      const rateRef = getTodayRateReferenceLine();
+      const est = getEstimatedTotalInfo();
+
+      const lines = [
+        `Hello ${SHOP_CONFIG.shopName}, I would like to place an order (${getActiveDisplayDate()}):`,
+        `• Item: ${item}`,
+        `• Cut: ${cut}`,
+        `• Quantity: ${qty}`,
+      ];
+
+      if (rateRef) lines.push(`• Reference Rate: ${rateRef}`);
+      if (est.amount) lines.push(`• Estimated Total: ${est.amount}`);
+      if (qualifiesForFreeEggs()) lines.push(`• Offer Applied: 4 Eggs FREE (1 Kg+ Chicken)`);
+
+      lines.push(`• Mode: ${fulfillment}`);
+      lines.push(`• Name: ${name}`);
+
+      if (fulfillment === 'Free Home Delivery') {
+        lines.push(`• Address: ${address || '[Delivery Address]'}`);
+      } else if (address) {
+        lines.push(`• Area: ${address}`);
+      }
+
+      if (notes) lines.push(`• Notes: ${notes}`);
+
+      return lines.join('\n');
+    }
+
+    function updateOrderPreview() {
+      if (orderPreviewText) {
+        orderPreviewText.textContent = buildOrderMessage();
+      }
+      if (estimatedTotalAmount && estimatedTotalBreakdown) {
+        const est = getEstimatedTotalInfo();
+        estimatedTotalAmount.textContent = est.amount || 'Confirm on WhatsApp';
+        estimatedTotalBreakdown.textContent = est.breakdown;
+      }
+    }
+
+    function updateOrderUI() {
+      const isEggs = itemSelect.value.includes('Eggs');
+      const isKheema = itemSelect.value.includes('Kheema');
+      const disableCut = isEggs || isKheema;
+      cutSelect.disabled = disableCut;
+      cutSelect.classList.toggle('opacity-60', disableCut);
+      cutSelect.classList.toggle('cursor-not-allowed', disableCut);
+
+      if (freeEggsNotice) {
+        freeEggsNotice.classList.toggle('hidden', !qualifiesForFreeEggs());
+      }
+
+      const isDelivery = getFulfillment() === 'Free Home Delivery';
+      if (addressReqStar) addressReqStar.classList.toggle('hidden', !isDelivery);
+      if (deliveryAddressInput) {
+        deliveryAddressInput.placeholder = isDelivery
+          ? 'Flat/House No, Road, OU Colony, Shaikpet'
+          : 'Optional for store pickup';
+      }
+
+      updateOrderPreview();
+    }
+
+    // =====================================================================
+    // 7. RATE BOARD RENDERING & REAL-TIME FIREBASE LISTENER
+    // =====================================================================
     function renderRatesToDOM() {
       const eggs12 = sanitizeRateNumber(currentRates.eggs12, DEFAULT_RATES.eggs12);
       const eggs30 = Math.round((eggs12 / 12) * 30);
@@ -1793,6 +2016,27 @@
       document.querySelectorAll('.js-live-eggs30').forEach((el) => { el.textContent = String(eggs30); });
       document.querySelectorAll('.js-live-farm').forEach((el) => { el.textContent = String(farmLive); });
 
+      if (waProductLinks.skinless) {
+        waProductLinks.skinless.href = buildWhatsAppUrl(
+          `Hello KS Meat Mart, I would like to order Skinless Chicken at today's rate (₹${skinless}/kg) with the 4 Free Eggs offer.`
+        );
+      }
+      if (waProductLinks.dressed) {
+        waProductLinks.dressed.href = buildWhatsAppUrl(
+          `Hello KS Meat Mart, I would like to order Dressed Chicken (With Skin) at today's rate (₹${dressed}/kg) with 4 Free Eggs.`
+        );
+      }
+      if (waProductLinks.liveBird) {
+        waProductLinks.liveBird.href = buildWhatsAppUrl(
+          `Hello KS Meat Mart, I would like to order Live Bird at today's rate (₹${retailLive}/kg retail).`
+        );
+      }
+      if (waProductLinks.eggs) {
+        waProductLinks.eggs.href = buildWhatsAppUrl(
+          `Hello KS Meat Mart, I would like to order Farm Fresh Eggs at today's rate (₹${eggs12} for 12 eggs / ₹${eggs30} per 30-egg tray).`
+        );
+      }
+
       if (rateEls.liveDate) {
         rateEls.liveDate.textContent = getActiveDisplayDate();
       }
@@ -1808,7 +2052,7 @@
       }
 
       if (rateEls.badgeState) {
-        rateEls.badgeState.textContent = isFirebaseLive ? 'Live Connected' : 'Fallback Mode';
+        rateEls.badgeState.textContent = isFirebaseLive ? 'Live Connected' : 'Offline / Cached';
       }
 
       updateOrderUI();
@@ -1852,12 +2096,7 @@
             } catch (e) {}
 
             renderRatesToDOM();
-
-            if (isOwnerUnlocked && ownerModal && !ownerModal.classList.contains('hidden')) {
-              populateOwnerInputs();
-            }
           } else {
-            // Firestore connected, but owner hasn't saved the first document yet
             isFirebaseLive = true;
             lastSyncTimeText = '';
             renderRatesToDOM();
@@ -1871,8 +2110,6 @@
       );
     }
 
-    // Order at Today's Rate Quick Button
-    const orderAtTodayRateBtn = document.getElementById('orderAtTodayRateBtn');
     if (orderAtTodayRateBtn) {
       orderAtTodayRateBtn.addEventListener('click', () => {
         const msg = [
@@ -1884,13 +2121,12 @@
           ``,
           `Please confirm delivery availability.`
         ].join('\n');
-        const url = `https://wa.me/${SHOP_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
-        window.open(url, '_blank', 'noopener,noreferrer');
+        window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
       });
     }
 
     // =====================================================================
-    // 6. HIGH-RES 1200x760 PNG RATE CARD GENERATOR
+    // 8. HIGH-RES 1200x760 PNG RATE CARD GENERATOR
     // =====================================================================
     function drawRoundedRectPath(ctx, x, y, w, h, radii) {
       const r = typeof radii === 'number'
@@ -2223,38 +2459,13 @@
       }
     }
 
-    const downloadRateCardBtn = document.getElementById('downloadRateCardBtn');
     if (downloadRateCardBtn) {
       downloadRateCardBtn.addEventListener('click', generateAndDownloadRateCardPNG);
     }
 
     // =====================================================================
-    // 7. OWNER MODAL: PIN PROTECTION & FIREBASE FIRESTORE SAVE
+    // 9. OWNER MODAL: PIN PROTECTION & FIREBASE FIRESTORE SAVE
     // =====================================================================
-    const ownerModal = document.getElementById('ownerModal');
-    const openOwnerModalBtn = document.getElementById('openOwnerModalBtn');
-    const closeOwnerModalBtn = document.getElementById('closeOwnerModalBtn');
-    const ownerModalMsg = document.getElementById('ownerModalMsg');
-    const ownerPinStep = document.getElementById('ownerPinStep');
-    const ownerPinForm = document.getElementById('ownerPinForm');
-    const ownerPinInput = document.getElementById('ownerPinInput');
-    const ownerEditorStep = document.getElementById('ownerEditorStep');
-
-    const editInputs = {
-      eggs12: document.getElementById('editEggs12'),
-      farmLive: document.getElementById('editFarmLive'),
-      retailLive: document.getElementById('editRetailLive'),
-      dressed: document.getElementById('editDressed'),
-      skinless: document.getElementById('editSkinless'),
-      rateDate: document.getElementById('editRateDate'),
-    };
-
-    const autoEstimateBtn = document.getElementById('autoEstimateBtn');
-    const saveOwnerRatesBtn = document.getElementById('saveOwnerRatesBtn');
-    const resetDefaultRatesBtn = document.getElementById('resetDefaultRatesBtn');
-
-    let isOwnerUnlocked = false;
-
     function showModalMsg(text, type) {
       if (!ownerModalMsg) return;
       ownerModalMsg.textContent = text;
@@ -2354,9 +2565,11 @@
       });
     }
 
-    if (saveOwnerRatesBtn) {
-      saveOwnerRatesBtn.addEventListener('click', async () => {
+    if (ownerEditorStep) {
+      ownerEditorStep.addEventListener('submit', async (e) => {
+        e.preventDefault();
         hideModalMsg();
+
         const updated = {
           eggs12: sanitizeRateNumber(editInputs.eggs12.value, 0),
           farmLive: sanitizeRateNumber(editInputs.farmLive.value, 0),
@@ -2383,7 +2596,7 @@
           lastSyncTimeText = getISTTimeFormatted(updated.updatedAt);
           try {
             localStorage.setItem(STORAGE_KEY_RATES, JSON.stringify(updated));
-          } catch (e) {}
+          } catch (err) {}
 
           renderRatesToDOM();
           closeOwnerModal();
@@ -2391,9 +2604,9 @@
         } catch (err) {
           console.error('Firestore write failed:', err);
           if (err && err.code === 'permission-denied') {
-            showModalMsg('Firebase blocked saving (permission-denied). Enable Firestore in Test Mode or allow writes in Firebase Console → Firestore Rules.', 'error');
+            showModalMsg('Firebase blocked saving (permission-denied). Publish the Firestore Rules in Firebase Console → Firestore Database → Rules.', 'error');
           } else {
-            showModalMsg(`Could not sync to Firebase: ${err.message || 'Check Firestore Database setup in Firebase Console.'}`, 'error');
+            showModalMsg(`Could not sync to Firebase: ${err.message || 'Check internet connection and Firestore setup.'}`, 'error');
           }
         } finally {
           saveOwnerRatesBtn.disabled = false;
@@ -2431,200 +2644,8 @@
     }
 
     // =====================================================================
-    // 8. INTERACTIVE QUICK WHATSAPP ORDER BUILDER
+    // 10. ORDER BUILDER EVENT LISTENERS
     // =====================================================================
-    const orderForm = document.getElementById('whatsappOrderForm');
-    const itemSelect = document.getElementById('orderItem');
-    const cutSelect = document.getElementById('orderCut');
-    const qtyButtons = document.querySelectorAll('.qty-btn');
-    const customQtyWrapper = document.getElementById('customQtyWrapper');
-    const customQtyInput = document.getElementById('customQtyInput');
-    const freeEggsNotice = document.getElementById('freeEggsNotice');
-    const fulfillmentRadios = document.querySelectorAll('input[name="fulfillment"]');
-    const customerNameInput = document.getElementById('customerName');
-    const deliveryAddressInput = document.getElementById('deliveryAddress');
-    const addressReqStar = document.getElementById('addressReqStar');
-    const orderNotesInput = document.getElementById('orderNotes');
-    const estimatedTotalBreakdown = document.getElementById('estimatedTotalBreakdown');
-    const estimatedTotalAmount = document.getElementById('estimatedTotalAmount');
-    const orderPreviewText = document.getElementById('orderPreviewText');
-    const formStatusBox = document.getElementById('formStatusBox');
-    const copyOrderBtn = document.getElementById('copyOrderBtn');
-
-    let selectedQuantity = '1 kg';
-
-    function showFormStatus(msg, type) {
-      if (!formStatusBox) return;
-      formStatusBox.textContent = msg;
-      formStatusBox.className = 'rounded-xl p-4 text-sm font-semibold border';
-      if (type === 'error') {
-        formStatusBox.classList.add('bg-red-50', 'border-red-200', 'text-red-800');
-      } else {
-        formStatusBox.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-800');
-      }
-      formStatusBox.classList.remove('hidden');
-    }
-
-    function hideFormStatus() {
-      if (formStatusBox) formStatusBox.classList.add('hidden');
-    }
-
-    function getFulfillment() {
-      const checked = document.querySelector('input[name="fulfillment"]:checked');
-      return checked ? checked.value : 'Free Home Delivery';
-    }
-
-    function getEffectiveQuantity() {
-      if (selectedQuantity === 'Custom') {
-        const val = customQtyInput.value.trim();
-        return val || 'Custom (please confirm)';
-      }
-      return selectedQuantity;
-    }
-
-    function qualifiesForFreeEggs() {
-      const item = itemSelect.value.toLowerCase();
-      if (!item.includes('chicken')) return false;
-      if (selectedQuantity === '1 kg' || selectedQuantity === '2 kg' || selectedQuantity === '5 kg+') {
-        return true;
-      }
-      if (selectedQuantity === 'Custom') {
-        const match = customQtyInput.value.match(/(\d+(\.\d+)?)/);
-        if (match && parseFloat(match[1]) >= 1 && !/g(ram)?s?\b/i.test(customQtyInput.value)) {
-          return true;
-        }
-      }
-      return false;
-    }
-
-    function getTodayRateReferenceLine() {
-      const item = itemSelect.value;
-      if (item === 'Chicken - Skinless') return `₹${currentRates.skinless}/kg (Today's Board Rate)`;
-      if (item === 'Chicken - With Skin') return `₹${currentRates.dressed}/kg (Today's Board Rate)`;
-      if (item === 'Chicken - Live Bird') return `₹${currentRates.retailLive}/kg (Today's Board Rate)`;
-      if (item === 'Farm Eggs (12 Eggs Pack)') return `₹${currentRates.eggs12} per 12 Eggs`;
-      if (item === 'Farm Eggs (30 Eggs Tray)') return `₹${Math.round((currentRates.eggs12 / 12) * 30)} per 30 Eggs Tray`;
-      return '';
-    }
-
-    function getEstimatedTotalInfo() {
-      const item = itemSelect.value;
-      const qtyRaw = getEffectiveQuantity();
-      let unitPrice = 0;
-      let unitLabel = 'kg';
-
-      if (item === 'Chicken - Skinless') unitPrice = currentRates.skinless;
-      else if (item === 'Chicken - With Skin') unitPrice = currentRates.dressed;
-      else if (item === 'Chicken - Live Bird') unitPrice = currentRates.retailLive;
-      else if (item === 'Farm Eggs (12 Eggs Pack)') { unitPrice = currentRates.eggs12; unitLabel = 'pack'; }
-      else if (item === 'Farm Eggs (30 Eggs Tray)') { unitPrice = Math.round((currentRates.eggs12 / 12) * 30); unitLabel = 'tray'; }
-
-      if (!unitPrice) {
-        return { amount: null, breakdown: 'Daily market rate confirmed on WhatsApp' };
-      }
-
-      let multiplier = null;
-      if (unitLabel === 'kg') {
-        if (qtyRaw === '500g') multiplier = 0.5;
-        else if (qtyRaw === '1 kg') multiplier = 1;
-        else if (qtyRaw === '2 kg') multiplier = 2;
-        else if (qtyRaw === '5 kg+') multiplier = 5;
-        else {
-          const m = String(qtyRaw).match(/(\d+(\.\d+)?)/);
-          if (m) {
-            const val = parseFloat(m[1]);
-            multiplier = /g(ram)?s?\b/i.test(qtyRaw) ? val / 1000 : val;
-          }
-        }
-      } else {
-        const m = String(qtyRaw).match(/(\d+(\.\d+)?)/);
-        multiplier = m ? parseFloat(m[1]) : 1;
-      }
-
-      if (!multiplier || multiplier <= 0) {
-        return { amount: null, breakdown: `Today's rate: ₹${unitPrice}/${unitLabel}` };
-      }
-
-      const total = Math.round(unitPrice * multiplier);
-      const prefix = qtyRaw === '5 kg+' ? '₹' + total + '+' : '₹' + total;
-      return {
-        amount: prefix,
-        breakdown: `${qtyRaw} × ₹${unitPrice}/${unitLabel}${qualifiesForFreeEggs() ? ' (+ 4 Eggs FREE)' : ''}`,
-      };
-    }
-
-    function buildOrderMessage() {
-      const item = itemSelect.value;
-      const isEggs = item.includes('Eggs');
-      const isKheema = item.includes('Kheema');
-      const cut = isEggs ? 'Standard Pack' : (isKheema ? 'Fresh Minced Kheema' : cutSelect.value);
-      const qty = getEffectiveQuantity();
-      const fulfillment = getFulfillment();
-      const name = customerNameInput.value.trim() || '[Your Name]';
-      const address = deliveryAddressInput.value.trim();
-      const notes = orderNotesInput.value.trim();
-      const rateRef = getTodayRateReferenceLine();
-      const est = getEstimatedTotalInfo();
-
-      const lines = [
-        `Hello ${SHOP_CONFIG.shopName}, I would like to place an order (${getActiveDisplayDate()}):`,
-        `• Item: ${item}`,
-        `• Cut: ${cut}`,
-        `• Quantity: ${qty}`,
-      ];
-
-      if (rateRef) lines.push(`• Reference Rate: ${rateRef}`);
-      if (est.amount) lines.push(`• Estimated Total: ${est.amount}`);
-      if (qualifiesForFreeEggs()) lines.push(`• Offer Applied: 4 Eggs FREE (1 Kg+ Chicken)`);
-
-      lines.push(`• Mode: ${fulfillment}`);
-      lines.push(`• Name: ${name}`);
-
-      if (fulfillment === 'Free Home Delivery') {
-        lines.push(`• Address: ${address || '[Delivery Address]'}`);
-      } else if (address) {
-        lines.push(`• Area: ${address}`);
-      }
-
-      if (notes) lines.push(`• Notes: ${notes}`);
-
-      return lines.join('\n');
-    }
-
-    function updateOrderPreview() {
-      if (orderPreviewText) {
-        orderPreviewText.textContent = buildOrderMessage();
-      }
-      if (estimatedTotalAmount && estimatedTotalBreakdown) {
-        const est = getEstimatedTotalInfo();
-        estimatedTotalAmount.textContent = est.amount || 'Confirm on WhatsApp';
-        estimatedTotalBreakdown.textContent = est.breakdown;
-      }
-    }
-
-    function updateOrderUI() {
-      const isEggs = itemSelect.value.includes('Eggs');
-      const isKheema = itemSelect.value.includes('Kheema');
-      const disableCut = isEggs || isKheema;
-      cutSelect.disabled = disableCut;
-      cutSelect.classList.toggle('opacity-60', disableCut);
-      cutSelect.classList.toggle('cursor-not-allowed', disableCut);
-
-      if (freeEggsNotice) {
-        freeEggsNotice.classList.toggle('hidden', !qualifiesForFreeEggs());
-      }
-
-      const isDelivery = getFulfillment() === 'Free Home Delivery';
-      if (addressReqStar) addressReqStar.classList.toggle('hidden', !isDelivery);
-      if (deliveryAddressInput) {
-        deliveryAddressInput.placeholder = isDelivery
-          ? 'Flat/House No, Road, OU Colony, Shaikpet'
-          : 'Optional for store pickup';
-      }
-
-      updateOrderPreview();
-    }
-
     qtyButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
         selectedQuantity = btn.getAttribute('data-qty') || '1 kg';
@@ -2655,17 +2676,22 @@
     });
 
     if (copyOrderBtn) {
-      copyOrderBtn.addEventListener('click', () => {
+      copyOrderBtn.addEventListener('click', async () => {
+        const text = buildOrderMessage();
         try {
-          const ta = document.createElement('textarea');
-          ta.value = buildOrderMessage();
-          ta.setAttribute('readonly', '');
-          ta.style.position = 'fixed';
-          ta.style.opacity = '0';
-          document.body.appendChild(ta);
-          ta.select();
-          document.execCommand('copy');
-          document.body.removeChild(ta);
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(text);
+          } else {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+          }
           showFormStatus('Order text copied! You can paste it into WhatsApp.', 'success');
         } catch (e) {
           showFormStatus('Could not copy automatically. Click "Send Order on WhatsApp" below.', 'error');
@@ -2698,14 +2724,13 @@
           return;
         }
 
-        const url = `https://wa.me/${SHOP_CONFIG.whatsappNumber}?text=${encodeURIComponent(buildOrderMessage())}`;
         showFormStatus('Opening WhatsApp with your formatted order...', 'success');
-        window.open(url, '_blank', 'noopener,noreferrer');
+        window.open(buildWhatsAppUrl(buildOrderMessage()), '_blank', 'noopener,noreferrer');
       });
     }
 
     // =====================================================================
-    // 9. INITIALIZE APP & START LIVE FIREBASE LISTENER
+    // 11. INITIALIZE APP & START LIVE FIREBASE LISTENER
     // =====================================================================
     loadCachedRatesFirst();
     startFirebaseLiveListener();
