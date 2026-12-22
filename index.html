@@ -309,15 +309,9 @@
 
         <!-- Section Header -->
         <div class="text-center max-w-2xl mx-auto mb-7 sm:mb-9">
-          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest text-brandred bg-brandred-light border border-brandred-border px-3.5 py-1.5 rounded-full mb-2.5">
-            Greater Hyderabad Daily Paper Rate Board
-          </span>
           <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-charcoal tracking-tight">
             Today's Eggs & Chicken Rates
           </h2>
-          <p class="mt-2 text-stone-600 text-sm sm:text-base">
-            Daily reference rates modeled on the ePaper Greater Hyderabad Zone rate card, updated live for <strong class="text-charcoal">KS Meat Mart</strong> customers.
-          </p>
         </div>
 
         <!-- CLASSIC YELLOW & RED NEWSPAPER / NECC RATE BOARD CARD -->
@@ -377,9 +371,8 @@
                 <!-- RIGHT COLUMN: Greater Hyderabad Zone Heading + Live Date Pill -->
                 <div class="md:col-span-4 text-center md:text-left space-y-1">
                   <div class="font-display font-extrabold text-charcoal uppercase leading-[1.15] tracking-tight">
-                    <div class="text-sm sm:text-base">SUGGESTED TODAY'S</div>
+                    <div class="text-sm sm:text-base">TODAY'S</div>
                     <div class="text-lg sm:text-xl text-black">EGGS & CHICKEN</div>
-                    <div class="text-sm sm:text-[15px] text-brandred-dark">GREATER HYDERABAD ZONE</div>
                     <div class="text-base sm:text-lg text-black">RATES</div>
                   </div>
 
@@ -607,7 +600,7 @@
             <!-- 4. BOTTOM RED FOOTER STRIP -->
             <div class="bg-brandred text-white px-4 py-2.5 text-center">
               <p class="font-display font-bold text-xs sm:text-sm tracking-wide">
-                Daily Paper Rate Reference • www.KSMeatMart.store
+                www.KSMeatMart.store
               </p>
             </div>
 
@@ -2058,7 +2051,7 @@
           rateEls.syncText.textContent = lastSyncTimeText ? `Live Synced • ${lastSyncTimeText}` : 'Live Synced';
         } else {
           rateEls.syncDot.className = 'w-2 h-2 rounded-full bg-neccyellow-top';
-          rateEls.syncText.textContent = 'Daily Paper Rate Reference';
+          rateEls.syncText.textContent = '';
         }
       }
 
@@ -2253,12 +2246,9 @@
         ctx.textBaseline = 'alphabetic';
         ctx.fillStyle = '#111827';
         ctx.font = '800 24px Poppins, Inter, Arial, sans-serif';
-        ctx.fillText("SUGGESTED TODAY'S", 790, 68);
+        ctx.fillText("TODAY'S", 790, 68);
         ctx.font = '900 32px Poppins, Inter, Arial, sans-serif';
         ctx.fillText('EGGS & CHICKEN', 790, 108);
-        ctx.fillStyle = '#991B1B';
-        ctx.font = '800 23px Poppins, Inter, Arial, sans-serif';
-        ctx.fillText('GREATER HYDERABAD ZONE', 790, 144);
         ctx.fillStyle = '#111827';
         ctx.font = '900 28px Poppins, Inter, Arial, sans-serif';
         ctx.fillText('RATES', 790, 180);
@@ -2436,7 +2426,7 @@
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(
-          'Daily Paper Rate Reference  •  www.KSMeatMart.store',
+          'www.KSMeatMart.store',
           W / 2,
           H - borderW - footerH / 2
         );
